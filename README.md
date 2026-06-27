@@ -1,5 +1,7 @@
-A general csv parser that's reusable
-- So I don't have to keep looking up boilerplate
+A reusable csv/tsv parser base tailored to my needs so I don't have to keep writing the same stuff each time I need a parser
+
+- A general csv parser that's reusable
+- So I don't have to keep looking up or writing boilerplate
 - Use optparse
   - `--s1` `--s2` `--s3` are the options for slurping files
     - or maybe `--slurp`/`-s` with multiple files possible?
